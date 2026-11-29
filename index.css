@@ -1,0 +1,345 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    scroll-behavior: smooth;
+}
+
+
+.home-page {
+    min-height: 100vh;
+    width: 100%;
+    background-color: rgb(175, 175, 224);
+    background-image: url("./Moody\ Floral\ Smoke\ Restaurant\ Background\ \(2\).png");
+    object-fit: cover;
+}
+
+/* NAVBAR */
+
+.navbar-collapse {
+    justify-content: end;
+    font-size: 17px;
+    /* padding: 6px; */
+}
+
+.navbar-nav a {
+    padding-left: 20px;
+}
+
+/* section - 1 */
+
+.main-biryani-img {
+    height: 525px;
+    padding: 20px;
+}
+
+.left-side {
+    padding: 20px;
+    width: 100%;
+}
+
+.L-R {
+    display: flex;
+}
+
+.Title {
+    color: white;
+    font-size: 100px;
+    width: 90%;
+    -webkit-text-stroke: 3px;
+}
+
+.discribstion {
+    color: white;
+    font-size: 28px;
+    width: 78%;
+    margin-top: 28px;
+    text-shadow: 0px 0px 3px gold;
+}
+
+/* view btn & order btn align-- */
+
+.view-button,
+.left-side div>:nth-child(1) {
+    height: 60px;
+    font-size: 22px;
+    width: 186px;
+    border-radius: 10px;
+    color: white;
+    background-color: black;
+    border: 1px solid gold;
+    box-shadow: 1px 1px 7px gold;
+    transition: all 0.4s;
+}
+
+/* btn hover  */
+.view-button:hover,
+.left-side div>:nth-child(1):hover {
+
+    background-color: white;
+    color: black !important;
+    font-weight: bold;
+    box-shadow: 1px 1px 7px rgb(82, 241, 33);
+}
+
+.right-side {
+    width: 42%;
+}
+
+/* right-side main-img outer-images  */
+
+.r1-img,
+.r2-img,
+.r3-img {
+    top: 10px;
+    height: 190px;
+    width: 190px;
+    background-color: rgba(225, 225, 225, 0.1);
+    border: 1px solid gold;
+    box-shadow: 1px 1px 7px gold;
+    backdrop-filter: blur(18px);
+    position: absolute;
+    border-radius: 50%;
+    animation: outer-img linear;
+    animation-duration: 1s;
+}
+
+@keyframes outer-img {
+
+    0% {
+        transform: scale(1.1);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+
+}
+
+.r1-img {
+    animation: r1-img linear 1s;
+    animation-fill-mode: forwards;
+    animation-duration: 1s;
+}
+
+@keyframes r1-img {
+    0% {
+        top: 0px;
+        left: 0px;
+    }
+
+    100% {
+        top: 210px;
+        left: -60px;
+    }
+}
+
+.r2-img {
+    animation: r2-img linear 1s;
+    animation-fill-mode: forwards;
+    animation-duration: 1s;
+}
+
+@keyframes r2-img {
+    0% {
+        top: 0px;
+        left: 0px;
+    }
+
+    100% {
+        left: 210px;
+
+    }
+}
+
+/* image sliding  */
+
+.img-track {
+    overflow: hidden;
+    width: 82%;
+    position: absolute;
+    bottom: 0%;
+}
+
+.track-line {
+    display: flex;
+    width: max-content;
+    animation: track 15s linear infinite;
+}
+
+.track-line:hover {
+    animation-play-state: paused;
+    cursor: pointer;
+}
+
+/* Group image  */
+
+.img-group img {
+    height: 100%;
+    width: 70px;
+    margin-left: 10px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 1px 1px 2px rgb(230, 196, 30);
+}
+
+@keyframes track {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+
+/* about-page */
+
+.about-page {
+    height: 100vh;
+    /* background-image: url("./Moody Floral Smoke Restaurant Background (2).png"); */
+    background-color: rgb(54, 34, 34);
+    animation: about-page;
+    animation-duration: 1s;
+    animation-fill-mode: forwards;
+    padding: 20px;
+}
+
+@keyframes about-page {
+    0% {
+        background-color: rgb(8, 5, 5);
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 1;
+    }
+
+}
+
+.about-page div>p {
+    width: 53%;
+    padding: 10px;
+    font-size: 30px;
+}
+
+.about-page div>img {
+    height: 135px;
+    width: 135px;
+    opacity: 0;
+    transition: all 0.3s;
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+
+.about-page div>img:hover {
+    opacity: 1;
+    scale: 1.5;
+    transform: translateY(10px);
+}
+
+
+/*========== TAB VIEW  =========*/
+
+@media only screen and (min-width:730px) and (max-width:991px) {
+
+    .left-side {
+        justify-content: center;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .right-side {
+        width: 100%;
+        justify-content: center;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    @keyframes r1-img {
+
+        0% {
+            top: 0px;
+            left: 10px;
+        }
+
+        100% {
+            top: 210px;
+            left: 150px;
+        }
+
+    }
+
+    .r3-img {
+        right: 159px;
+
+    }
+
+}
+
+/* mobile view } */
+@media only screen and (min-width:320px) and (max-width:600px) {
+
+    .Title {
+        font-size: 21px;
+        -webkit-text-stroke: 0px;
+    }
+
+    .discribstion {
+        font-size: 17px;
+        width: 100%;
+
+    }
+
+
+    .view-button,
+    .left-side div>:nth-child(1) {
+        height: 41px;
+        font-size: 11px;
+        width: 186px;
+    }
+
+    .r1-img,
+    .r2-img,
+    .r3-img {
+        top: 3px;
+        height: 100px;
+        width: 100px;
+        margin-left: 6px;
+
+    }
+
+    .r1-img {
+        top: 3px !important;
+        left: 3px !important;
+    }
+
+
+    .img-track {
+        width: 100%;
+    }
+
+    .main-biryani-img {
+        height: 300px;
+    }
+
+    .right-side {
+        justify-content: center;
+        align-items: center;
+        display: flex;
+        width: 100%;
+    }
+
+    .mutton-txt {
+        display: none;
+    }
+}
