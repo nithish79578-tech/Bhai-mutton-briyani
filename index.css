@@ -323,6 +323,9 @@ body {
         left: 3px !important;
     }
 
+    .r2-img {
+    left: 255px !important;
+    }
 
     .img-track {
         width: 100%;
