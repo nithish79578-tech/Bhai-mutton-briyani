@@ -10,7 +10,7 @@ body {
 
 
 .home-page {
-    min-height: 100vh;
+    min-height: 50vh;
     width: 100%;
     background-color: rgb(175, 175, 224);
     background-image: url("./Moody\ Floral\ Smoke\ Restaurant\ Background\ \(2\).png");
@@ -200,7 +200,7 @@ body {
 /* about-page */
 
 .about-page {
-    height: 100vh;
+    min-height: 100vh;
     /* background-image: url("./Moody Floral Smoke Restaurant Background (2).png"); */
     background-color: rgb(54, 34, 34);
     animation: about-page;
@@ -289,6 +289,18 @@ body {
 /* mobile view } */
 @media only screen and (min-width:320px) and (max-width:600px) {
 
+    .navbar-light .navbar-brand {
+        color: rgba(0, 0, 0, .9) !important;
+    }
+
+    .navbar-nav {
+        align-items: center;
+    }
+    .bg-dark {
+    background-color: #8e9193 !important;
+    }
+
+
     .Title {
         font-size: 21px;
         -webkit-text-stroke: 0px;
@@ -298,6 +310,20 @@ body {
         font-size: 17px;
         width: 100%;
 
+    }
+
+    .about-page div>p {
+        font-size: 17px;
+        width: 99%;
+    }
+
+    .about-page div>img {
+        height: 97px;
+        width: 102px;
+    }
+
+    .direction {
+        flex-direction: column;
     }
 
 
@@ -314,7 +340,7 @@ body {
         top: 3px;
         height: 100px;
         width: 100px;
-        margin-left: 6px;
+        margin-left: 2px;
 
     }
 
@@ -324,7 +350,7 @@ body {
     }
 
     .r2-img {
-    left: 255px !important;
+        left: 268px !important;
     }
 
     .img-track {
